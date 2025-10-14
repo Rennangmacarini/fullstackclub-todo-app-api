@@ -1,0 +1,25 @@
+{
+  "tasks": [
+    {
+      "id": "6a1d6878-3db4-4792-a452-8016953a47f1",
+      "title": "Ingles",
+      "time": "morning",
+      "description": "Aprender",
+      "status": "done"
+    },
+    {
+      "id": "81d903f1-90c3-47ed-af67-a898615e6686",
+      "title": "fazer nada",
+      "time": "evening",
+      "description": "nada mais que nada",
+      "status": "not_started"
+    },
+    {
+      "id": "c59a371e-a441-4b3f-bc94-43ee623b0648",
+      "title": "ir trampa",
+      "time": "afternoon",
+      "description": "klabin",
+      "status": "in_progress"
+    }
+  ]
+}
